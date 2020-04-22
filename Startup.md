@@ -1,5 +1,3 @@
-# Startup
-
 If you subscribe to the [[Dependency Injection]] philosophy of software architecture, you can extend further by using the *Startup* philosophy of software architecture.
 
 Namely startup has the steps:
