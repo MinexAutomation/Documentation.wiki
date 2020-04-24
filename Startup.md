@@ -18,3 +18,13 @@ This is done using factory methods on the dependency injection container. These 
 There is no downside of factory methods, they appear as a line in the startup script, just like all the other extension methods!
 
 
+# IServiceBuilder
+
+The IServiceBuilder interface allows configuration of configuration, services collection, and services.
+
+The IServiceBuilder<out TService> interface extends IServiceBuilder and allows the IServiceBuilder instance to build the service.
+
+
+
+# IWebServiceBuilder
+
